@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My AI Website</title>
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      background: purple;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🔥 My AI Game Helper</h1>
+<p>Click the button to generate an idea</p>
+
+<button onclick="generateIdea()">Generate Idea</button>
+
+<p id="output"></p>
+
+<script>
+function generateIdea() {
+  const ideas = [
+    "Horror game in a broken arcade 👻",
+    "Roblox killer vs survivors 🔪",
+    "Backrooms playground level 🎈",
+    "Haunted mascot chasing you 🐰",
+    "Escape the abandoned pizza place 🍕"
+  ];
+
+  const random = ideas[Math.floor(Math.random() * ideas.length)];
+  document.getElementById("output").innerText = random;
+}
+</script>
+
+</body>
+</html>
